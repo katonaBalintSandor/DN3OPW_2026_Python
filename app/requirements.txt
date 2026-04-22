@@ -1,0 +1,1 @@
+pip install customtkinter mysql-connector-python bcrypt pillow scikit-learn numpy pandas requests pytest
